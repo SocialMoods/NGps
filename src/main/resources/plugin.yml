@@ -1,0 +1,5 @@
+name: NGps
+author: SocialMoods
+version: 1.0.0
+api: 1.0.0
+main: ru.socialmoods.ngps.NGps

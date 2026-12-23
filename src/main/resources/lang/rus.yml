@@ -1,0 +1,18 @@
+command-in-game: "Эта команда доступна только в игре!"
+command-no-permission: "У вас нет прав на эту команду"
+command-description: "Навигация по координатам"
+command-admin-description: "Управление настройками навигации"
+command-usage: "Использование: /[0] <x> <y> <z>. Чтобы отключить навигацию, введите /[0]"
+command-usage-reload: "Использование: /[0] reload"
+command-invalid-coordinates: "Укажите три конечных числа для координат"
+
+generic-navigation-started: "Навигация до координат [0] [1] [2] включена"
+generic-navigation-stopped: "Навигация отключена"
+generic-no-active-route: "У вас нет активного маршрута. Начать навигацию: /[0] <x> <y> <z>"
+generic-navigation-error: "Не удалось обновить маршрут"
+generic-target-reached: "Вы достигли цели!"
+generic-coordinate-label: "Координаты §f[0] [1] [2]"
+generic-navigation-label: "[0] §7| §f[1] м"
+
+generic-reloaded: "Настройки и локализация перезагружены"
+generic-reload-error: "Не удалось перезагрузить настройки. Подробности в логах сервера"
